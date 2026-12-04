@@ -1,147 +1,575 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ziad Khaled | Software Engineer</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1110" />
+  <meta name="description" content="Ziad Khaled — Software Engineering student focused on backend and web development with C#, ASP.NET Core, Python, Flask, and SQL." />
+
+  <meta property="og:title" content="Ziad Khaled | Software Developer" />
+  <meta property="og:description" content="Building practical web applications and backend systems." />
+  <meta property="og:type" content="website" />
+
+  <title>Ziad Khaled | Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-    <header class="topbar">
-        <div class="wrapper topbar-inner">
-            <a href="#" class="brand-mark">
-                <span class="brand-dot"></span>
-                <span>Ziad Khaled</span>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="#home" aria-label="Ziad Khaled home">
+        <span class="brand-symbol">Z<span>.</span></span>
+        <span class="brand-name">ZIAD KHALED</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mainNav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">
+          Let's talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+
+        <div class="hero-copy reveal">
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            SOFTWARE ENGINEERING STUDENT
+            <span class="eyebrow-line"></span>
+            ASSIUT, EGYPT
+          </div>
+
+          <h1>
+            Turning ideas into<br />
+            <span class="gradient-text">working software.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I'm Ziad, a Software Engineering student focused on backend and web development.
+            I enjoy building practical applications, designing reliable data flows,
+            and solving problems through code.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              Explore my work <i class="fa-solid fa-arrow-down"></i>
             </a>
 
-            <nav class="nav-group">
-                <a href="#about">About</a>
-                <a href="#stack">Stack</a>
-                <a href="#contact">Contact</a>
-            </nav>
+            <a class="button button-quiet"
+               href="https://www.linkedin.com/in/ziad-khaled-01a5a8296/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+          </div>
 
-            <div style="display: flex; align-items: center; gap: 10px;">
-                <a href="https://www.linkedin.com/in/ziad-khaled-01a5a8296?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener" class="btn-secondary">
-                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                </a>
-                <a href="https://wa.me/201278836362?text=Hi%20Ziad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
-                   target="_blank" rel="noopener" class="btn-primary">
-                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                </a>
-            </div>
+          <div class="hero-footnote">
+            <span class="mono-mark">01 / 04</span>
+            <span>BACKEND · WEB · PROBLEM SOLVING</span>
+          </div>
+
         </div>
-    </header>
 
-    <main>
-        <section class="profile-section" id="about">
-            <div class="wrapper">
-                <div class="profile-card">
-                    <div class="avatar-ring">
-                        <div class="avatar-circle">
-                            <img src="myphoto.jpeg" alt="Ziad Khaled" id="profilePhoto"
-                                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';" />
-                            <div class="photo-fallback" id="photoFallback">
-                                <i class="fa-solid fa-user"></i>
-                                <span>avatar.jpg</span>
-                            </div>
-                        </div>
-                    </div>
+        <div class="hero-visual reveal" aria-label="Ziad Khaled profile card">
 
-                    <div class="profile-info">
-                        <div class="role-tag">Software Engineer &amp; CS Student</div>
-                        <h1 class="name">Ziad Khaled</h1>
-                        <p class="bio">
-                            Computer Science student and software engineer building practical web applications,
-                            backend systems, and clean software solutions with focus on reliability and clarity.
-                        </p>
+          <div class="visual-topline">
+            <span>PROFILE / 001</span>
+            <span class="visual-live"><i></i> AVAILABLE TO CONNECT</span>
+          </div>
 
-                        <div class="meta-row">
-                            <span><i class="fa-solid fa-location-dot"></i> Assiut, Egypt</span>
-                            <span><i class="fa-brands fa-whatsapp"></i> +20 127 883 6362</span>
-                        </div>
+          <div class="portrait-frame">
+            <div class="portrait-grid" aria-hidden="true"></div>
 
-                        <div class="cta-row">
-                            <a href="https://wa.me/201278836362?text=Hi%20Ziad%2C%20I%20would%20like%20to%20discuss%20a%20project."
-                               target="_blank" rel="noopener" class="btn-primary">
-                                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
-                            </a>
-                            <a href="https://www.linkedin.com/in/ziad-khaled-01a5a8296?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener" class="btn-secondary">
-                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                            </a>
-                            <button type="button" class="btn-secondary" id="copyPhoneBtn" data-phone="01278836362">
-                                <i class="fa-regular fa-copy"></i>
-                                <span id="copyPhoneText">01278836362</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
+            <img src="myphoto.jpeg"
+                 alt="Portrait of Ziad Khaled"
+                 class="portrait"
+                 id="profilePhoto" />
+
+            <div class="portrait-fallback" id="photoFallback" aria-hidden="true">
+              ZK
             </div>
-        </section>
 
-        <section class="section" id="stack">
-            <div class="wrapper">
-                <div class="section-heading">Engineering &amp; Core Skills</div>
-                <div class="two-col">
-                    <div class="panel">
-                        <h2>Backend &amp; Web Development</h2>
-                        <p>
-                            Building structured web apps, relational schemas, authentication flows, and
-                            reliable server-side logic.
-                        </p>
-                        <div class="chip-list">
-                            <span class="chip">Python / Flask</span>
-                            <span class="chip">C# / ASP.NET Core MVC</span>
-                            <span class="chip">SQLAlchemy / MySQL</span>
-                            <span class="chip">HTML5 / CSS3 / JavaScript</span>
-                        </div>
-                    </div>
-
-                    <div class="panel">
-                        <h2>Computer Science &amp; Systems</h2>
-                        <p>
-                            Strong grounding in core computer science fundamentals, problem solving,
-                            networking basics, and Linux environments.
-                        </p>
-                        <div class="chip-list">
-                            <span class="chip">C++</span>
-                            <span class="chip">Data Structures &amp; Algorithms</span>
-                            <span class="chip">Compilers &amp; Cryptography</span>
-                            <span class="chip">CCNA &amp; Linux</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="portrait-caption">
+              <span>ZIAD KHALED</span>
+              <span>SOFTWARE DEVELOPER</span>
             </div>
-        </section>
+          </div>
 
-        <section class="section" id="contact">
-            <div class="wrapper">
-                <div class="contact-strip">
-                    <div>
-                        <h3>Direct Contact</h3>
-                        <p>Reach out directly on WhatsApp at <strong>01278836362</strong> or connect on LinkedIn.</p>
-                    </div>
-                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-                        <a href="https://wa.me/201278836362?text=Hello%20Ziad%2C%20I%20found%20your%20number%20on%20your%20portfolio."
-                           target="_blank" rel="noopener" class="btn-primary">
-                            <i class="fa-brands fa-whatsapp"></i> Message 01278836362
-                        </a>
-                        <a href="https://www.linkedin.com/in/ziad-khaled-01a5a8296?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener" class="btn-secondary">
-                            <i class="fa-brands fa-linkedin-in"></i> LinkedIn Profile
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+          <div class="visual-bottomline">
+            <span><i class="fa-solid fa-location-dot"></i> Assiut, Egypt</span>
+            <span class="mono-mark">PORTFOLIO</span>
+          </div>
 
-    <footer>
-        <div class="wrapper">
-            &copy; <span id="yearNow">2026</span> Ziad Khaled. All rights reserved.
+          <div class="orbit orbit-a" aria-hidden="true"></div>
+          <div class="orbit orbit-b" aria-hidden="true"></div>
+
         </div>
-    </footer>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="container hero-scroll">
+        <span></span> SCROLL TO EXPLORE
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section-pad section-border" id="about">
+      <div class="container section-grid">
+
+        <div class="section-label reveal">
+          <span class="mono-mark">01</span>
+          <span>ABOUT ME</span>
+        </div>
+
+        <div class="section-content reveal">
+
+          <h2 class="section-title">
+            Curious by nature.<br />
+            <span class="muted-title">Practical by design.</span>
+          </h2>
+
+          <div class="about-columns">
+
+            <p>
+              I’m studying Computer Science and Artificial Intelligence,
+              following the Software Engineering track at Assiut National University.
+              My main interest is building backend-powered applications that solve
+              real problems and are structured to be understandable and maintainable.
+            </p>
+
+            <p>
+              I work with C# and ASP.NET Core alongside Python and Flask,
+              and I’m continuously strengthening my understanding of databases,
+              software design, and core computer science concepts through
+              coursework and hands-on projects.
+            </p>
+
+          </div>
+
+          <div class="about-highlights">
+            <div>
+              <strong>Backend</strong>
+              <span>Application logic & APIs</span>
+            </div>
+
+            <div>
+              <strong>Databases</strong>
+              <span>Relational data & SQL</span>
+            </div>
+
+            <div>
+              <strong>Mindset</strong>
+              <span>Learn, build, improve</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section-pad section-border" id="skills">
+      <div class="container">
+
+        <div class="section-heading-row reveal">
+
+          <div>
+            <div class="section-label">
+              <span class="mono-mark">02</span>
+              <span>MY TOOLKIT</span>
+            </div>
+
+            <h2 class="section-title">
+              Skills & technologies<span class="accent-dot">.</span>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Technologies I use in coursework and projects,
+            with a focus on backend development.
+          </p>
+
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <i class="fa-solid fa-server"></i>
+            </div>
+
+            <h3>Backend development</h3>
+
+            <p>
+              Building server-side logic, web applications,
+              and API-driven features.
+            </p>
+
+            <div class="tag-list">
+              <span>C#</span>
+              <span>ASP.NET Core MVC</span>
+              <span>Python</span>
+              <span>Flask</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+
+            <h3>Databases</h3>
+
+            <p>
+              Working with relational data, schemas,
+              and application persistence.
+            </p>
+
+            <div class="tag-list">
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>SQLAlchemy</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h3>Programming & web</h3>
+
+            <p>
+              Developing core programming skills
+              and clean, responsive interfaces.
+            </p>
+
+            <div class="tag-list">
+              <span>C++</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+
+            <h3>CS foundations</h3>
+
+            <p>
+              Academic foundations that support
+              my approach to software engineering.
+            </p>
+
+            <div class="tag-list">
+              <span>Data structures</span>
+              <span>Algorithms</span>
+              <span>Networking</span>
+              <span>Linux</span>
+              <span>Cryptography</span>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="skills-note">
+          <i class="fa-regular fa-circle-info"></i>
+          Skill tags represent technologies and topics I have studied
+          or used in projects; proficiency varies by area.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section-pad section-border" id="projects">
+      <div class="container">
+
+        <div class="section-heading-row reveal">
+
+          <div>
+            <div class="section-label">
+              <span class="mono-mark">03</span>
+              <span>SELECTED WORK</span>
+            </div>
+
+            <h2 class="section-title">
+              Things I've built<span class="accent-dot">.</span>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            A selection of practical projects where I applied
+            programming, backend logic, and database concepts.
+          </p>
+
+        </div>
+
+        <div class="projects-list">
+
+          <!-- PROJECT 01: REVIO -->
+          <article class="project-card project-featured reveal">
+
+            <a class="project-visual project-image-visual revio-visual"
+               href="images/revio-homepage.webp"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Open REVIO homepage screenshot">
+
+              <img src="images/revio-homepage.webp"
+                   alt="REVIO car care and booking platform homepage"
+                   class="project-screenshot" />
+
+              <span class="visual-index">PROJECT / 01</span>
+
+              <span class="image-hint">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                VIEW SCREENSHOT
+              </span>
+
+            </a>
+
+            <div class="project-info">
+
+              <div class="project-meta">
+                <span>WEB APPLICATION</span>
+                <span class="project-status">FEATURED PROJECT</span>
+              </div>
+
+              <h3>REVIO — Car Care Booking Platform</h3>
+
+              <p>
+                A web platform for discovering and booking car care services,
+                designed around a clear customer journey and service-management workflow.
+              </p>
+
+              <div class="tag-list">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Flask-SQLAlchemy</span>
+                <span>Flask-WTF</span>
+              </div>
+
+              <ul class="project-points">
+                <li>Customer booking and order-management workflow</li>
+                <li>Admin and representative roles</li>
+                <li>Server-side pricing and discount handling</li>
+                <li>Administrative tools and operational records</li>
+              </ul>
+
+            </div>
+          </article>
+
+          <!-- PROJECT 02: GG STORE -->
+          <article class="project-card reveal">
+
+            <a class="project-visual project-image-visual gg-visual"
+               href="images/gg-store-catalog.webp"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Open GG Store catalog screenshot">
+
+              <img src="images/gg-store-catalog.webp"
+                   alt="GG Store gaming products catalog"
+                   class="project-screenshot" />
+
+              <span class="visual-index">PROJECT / 02</span>
+
+              <span class="image-hint">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                VIEW SCREENSHOT
+              </span>
+
+            </a>
+
+            <div class="project-info">
+
+              <div class="project-meta">
+                <span>TEAM PROJECT · E-COMMERCE</span>
+                <span class="project-status">2-PERSON TEAM</span>
+              </div>
+
+              <h3>GG Store — Gaming E-commerce</h3>
+
+              <p>
+                An online gaming store developed as a university team project.
+                The storefront provides a game catalog with category browsing,
+                search, product details, cart access, and account entry points.
+              </p>
+
+              <div class="tag-list">
+                <span>E-commerce</span>
+                <span>University Project</span>
+                <span>Team Collaboration</span>
+              </div>
+
+              <ul class="project-points">
+                <li>Developed collaboratively in a two-person team</li>
+                <li>Game catalog with category navigation and search</li>
+                <li>Product cards and details interface</li>
+                <li>Shopping cart and account entry points</li>
+              </ul>
+
+            </div>
+          </article>
+
+        </div>
+
+        <p class="project-disclaimer">
+          Project descriptions summarize the work and technologies used.
+          Repository and live-demo links can be added when available.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section-pad section-border" id="education">
+      <div class="container section-grid">
+
+        <div class="section-label reveal">
+          <span class="mono-mark">04</span>
+          <span>EDUCATION</span>
+        </div>
+
+        <div class="section-content reveal">
+
+          <h2 class="section-title">
+            Learning the craft<span class="accent-dot">.</span>
+          </h2>
+
+          <div class="education-card">
+
+            <div class="education-mark">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+              <span class="education-type">UNDERGRADUATE STUDIES</span>
+
+              <h3>Assiut National University</h3>
+
+              <p>Computer Science & Artificial Intelligence</p>
+
+              <span class="education-track">Software Engineering Track</span>
+            </div>
+
+            <span class="education-location">Assiut, Egypt</span>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-panel reveal">
+
+        <div class="contact-orb" aria-hidden="true"></div>
+
+        <div class="section-label">
+          <span class="mono-mark">05</span>
+          <span>GET IN TOUCH</span>
+        </div>
+
+        <h2>
+          Have a project in mind?<br />
+          <span class="muted-title">Let's connect.</span>
+        </h2>
+
+        <p>
+          I'm open to connecting with developers, discussing software projects,
+          and exploring learning and collaboration opportunities.
+        </p>
+
+        <div class="contact-actions">
+
+          <a class="button button-primary"
+             href="https://wa.me/201278836362?text=Hi%20Ziad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
+             target="_blank"
+             rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+            Message on WhatsApp
+          </a>
+
+          <a class="button button-outline"
+             href="https://www.linkedin.com/in/ziad-khaled-01a5a8296/"
+             target="_blank"
+             rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin-in"></i>
+            Connect on LinkedIn
+          </a>
+
+          <button class="button button-outline copy-button"
+                  id="copyPhoneBtn"
+                  type="button"
+                  data-phone="01278836362">
+            <i class="fa-regular fa-copy"></i>
+            <span id="copyPhoneText">Copy phone number</span>
+          </button>
+
+        </div>
+
+        <div class="contact-phone">+20 127 883 6362</div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-symbol">Z<span>.</span></span>
+        <span class="brand-name">ZIAD KHALED</span>
+      </a>
+
+      <span>Designed & built with care.</span>
+
+      <span>
+        © <span id="yearNow">2026</span> Ziad Khaled
+      </span>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
